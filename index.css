@@ -1,0 +1,87 @@
+body {
+  background: beige;
+  height: 100vh;            
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;                 
+}
+.container {
+  width: 250px;
+  min-width: 250px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #075985;
+  color: white;
+  padding: 0.1em 3em 2em 3em;
+  text-align: center;
+  border-radius: 20px;
+  border-color: white;
+  border: 4px solid white;
+  gap: 2em;
+}
+
+
+@font-face {
+  font-family: "Cursed Timer ULiL";
+  src: url("CursedTimerUlil-Aznm.ttf") format("truetype");
+}
+
+.counter {
+  font-family: "Cursed Timer ULiL", sans-serif;
+  background-color: black;
+  padding: 1rem;
+  border-radius: 5px;
+  margin-top: 0.1em;
+  margin-bottom: 0.2em;
+  width: 2em;
+  color: red;
+  font-size: 40px;
+  text-align: center;
+  border: 2px white solid;
+}
+
+h3 {
+    margin-bottom: 0;
+    font-size: 25px;
+    margin-top: 0.5em;
+}
+
+.btn-row {
+  display: flex;      
+  gap: 1px;          
+  justify-content: space-around; 
+}
+
+.btn {
+  font-family: "Cursed Timer ULiL", sans-serif;
+  color: white;
+  background-color: #075985;
+  border-radius: 5px;
+  border: solid white 0.1em;
+}
+
+.finishContainer {
+  display: flex;
+  justify-content: center;
+  width: 100%;          
+}
+
+#finish-btn {
+  background-color: green;
+  color: white;
+  border-radius: 5px;
+  border-color: white;
+  padding: 0.5em 1em;
+  font-size: 1rem;
+}
+
+.teams {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2em;
+  margin-bottom: 1em;
+} 
+
+
